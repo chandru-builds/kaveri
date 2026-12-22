@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nuktaknda" format="2">
+  <unicode hex="0CBC"/>
+  <anchor x="-273.83236582663966" y="-24.96" name="_Anchor5"/>
+  <outline>
+    <contour>
+      <point x="-402.2518005371094" y="-150.0" type="curve" smooth="yes"/>
+      <point x="-388.7520751953125" y="-150.0"/>
+      <point x="-375.8017578125" y="-137.79542541503906"/>
+      <point x="-372.68182373046875" y="-124.80000305175781" type="curve" smooth="yes"/>
+      <point x="-369.5618896484375" y="-111.80457305908203"/>
+      <point x="-376.652099609375" y="-99.5999984741211"/>
+      <point x="-390.1518249511719" y="-99.5999984741211" type="curve" smooth="yes"/>
+      <point x="-403.6515808105469" y="-99.5999984741211"/>
+      <point x="-416.6018981933594" y="-111.80457305908203"/>
+      <point x="-419.7218322753906" y="-124.80000305175781" type="curve" smooth="yes"/>
+      <point x="-422.8417663574219" y="-137.79542541503906"/>
+      <point x="-415.7515563964844" y="-150.0"/>
+    </contour>
+    <contour>
+      <point x="-204.49180603027344" y="-150.0" type="curve" smooth="yes"/>
+      <point x="-190.9920654296875" y="-150.0"/>
+      <point x="-178.04176330566406" y="-137.79542541503906"/>
+      <point x="-174.9218292236328" y="-124.80000305175781" type="curve" smooth="yes"/>
+      <point x="-171.80191040039062" y="-111.80457305908203"/>
+      <point x="-178.89210510253906" y="-99.5999984741211"/>
+      <point x="-192.391845703125" y="-99.5999984741211" type="curve" smooth="yes"/>
+      <point x="-205.8916015625" y="-99.5999984741211"/>
+      <point x="-218.84190368652344" y="-111.80457305908203"/>
+      <point x="-221.96182250976562" y="-124.80000305175781" type="curve" smooth="yes"/>
+      <point x="-225.08175659179688" y="-137.79542541503906"/>
+      <point x="-217.99156188964844" y="-150.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Nonspacing</string>
+    </dict>
+  </lib>
+</glyph>

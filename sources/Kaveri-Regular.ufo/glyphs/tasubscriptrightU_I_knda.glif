@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tasubscriptrightUIknda" format="2">
+  <advance width="97"/>
+  <anchor x="83.31966183191277" y="-227.76000000000002" name="exit"/>
+  <outline>
+    <component base="tasubscriptknda" xOffset="38" yOffset="-25"/>
+  </outline>
+</glyph>

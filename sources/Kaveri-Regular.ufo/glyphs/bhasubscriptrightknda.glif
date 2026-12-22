@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bhasubscriptrightknda" format="2">
+  <advance width="244"/>
+  <anchor x="305.31202765855244" y="-202.8" name="exit"/>
+  <outline>
+    <component base="bhasubscriptknda" xOffset="138" yOffset="-80"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Spacing Combining</string>
+    </dict>
+  </lib>
+</glyph>

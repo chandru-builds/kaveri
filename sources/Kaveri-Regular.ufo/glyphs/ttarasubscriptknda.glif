@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ttarasubscriptknda" format="2">
+  <advance width="176"/>
+  <anchor x="241.95202765855245" y="-202.8" name="exit"/>
+  <outline>
+    <component base="ttasubscriptknda"/>
+    <component base="rasubscriptaltknda" xOffset="99"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Spacing Combining</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ttasubscriptrightknda" format="2">
+  <advance width="187"/>
+  <anchor x="252.51202765855246" y="-202.8" name="exit"/>
+  <outline>
+    <component base="ttasubscriptknda" xOffset="105" yOffset="-86"/>
+  </outline>
+</glyph>

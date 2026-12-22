@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nasubscriptrightknda" format="2">
+  <advance width="109"/>
+  <anchor x="185.31202765855247" y="-202.8" name="exit"/>
+  <outline>
+    <component base="nasubscriptknda" xOffset="27" yOffset="-86"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Spacing Combining</string>
+    </dict>
+  </lib>
+</glyph>

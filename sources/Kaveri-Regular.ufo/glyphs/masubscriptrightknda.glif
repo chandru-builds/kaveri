@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="masubscriptrightknda" format="2">
+  <advance width="182"/>
+  <anchor x="257.31202765855244" y="-202.8" name="exit"/>
+  <outline>
+    <component base="masubscriptknda" xOffset="-46" yOffset="-86"/>
+  </outline>
+</glyph>

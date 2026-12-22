@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ssasubscriptrightknda" format="2">
+  <advance width="60"/>
+  <anchor x="157.47202765855246" y="-202.8" name="exit"/>
+  <outline>
+    <component base="ssasubscriptknda" xOffset="-34" yOffset="-97"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Spacing Combining</string>
+    </dict>
+  </lib>
+</glyph>

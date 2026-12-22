@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rrvocalicvowelsignaltknda" format="2">
+  <advance width="748"/>
+  <anchor x="-30.687972341447534" y="-202.8" name="entry"/>
+  <outline>
+    <component base="rrvocalicvowelsignknda" xOffset="278" yOffset="-122"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Spacing</string>
+    </dict>
+  </lib>
+</glyph>

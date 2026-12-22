@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="shasubscriptrightknda" format="2">
+  <advance width="124"/>
+  <anchor x="176.67202765855245" y="-202.8" name="exit"/>
+  <outline>
+    <component base="shasubscriptknda" xOffset="-49" yOffset="-86"/>
+  </outline>
+</glyph>

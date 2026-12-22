@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kassaknda" format="2">
+  <advance width="543"/>
+  <anchor x="276.0076341733603" y="-24.96" name="Anchor5"/>
+  <anchor x="543.3920276585524" y="-202.8" name="exit"/>
+  <outline>
+    <component base="kaknda"/>
+    <component base="ssasubscriptknda" xOffset="403" yOffset="55"/>
+  </outline>
+</glyph>

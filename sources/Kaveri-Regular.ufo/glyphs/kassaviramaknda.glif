@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kassaviramaknda" format="2">
+  <advance width="789"/>
+  <anchor x="276.0076341733603" y="-24.96" name="Anchor5"/>
+  <anchor x="546.0651688590484" y="-147.68" name="exit"/>
+  <outline>
+    <component base="kanocrestknda"/>
+    <component base="viramaknda" xOffset="505"/>
+    <component base="ssasubscriptknda" xOffset="403" yOffset="55"/>
+  </outline>
+</glyph>

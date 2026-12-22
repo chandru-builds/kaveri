@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mayasubscriptUIknda" format="2">
+  <advance width="683"/>
+  <outline>
+    <component base="masubscriptUIknda" xOffset="8" yOffset="32"/>
+    <component base="yasubscriptaltUIknda" xOffset="301"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Spacing Combining</string>
+    </dict>
+  </lib>
+</glyph>

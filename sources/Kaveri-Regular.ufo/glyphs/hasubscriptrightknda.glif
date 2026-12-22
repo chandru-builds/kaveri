@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hasubscriptrightknda" format="2">
+  <advance width="144"/>
+  <anchor x="219.87202765855247" y="-202.8" name="exit"/>
+  <outline>
+    <component base="hasubscriptknda" xOffset="74" yOffset="-86"/>
+  </outline>
+</glyph>

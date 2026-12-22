@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lvocalicvowelsignaltknda" format="2">
+  <advance width="420"/>
+  <anchor x="425.24779299364343" y="-287.04" name="exit"/>
+  <anchor x="-30.687972341447534" y="-202.8" name="entry"/>
+  <outline>
+    <component base="lvocalicvowelsignknda" xOffset="305" yOffset="-84"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Other</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lig_jnya_aa" format="2">
+  <advance width="1127"/>
+  <outline>
+    <component base="lig_013_ja_aa"/>
+    <component base="nyasubscriptknda" xOffset="562"/>
+  </outline>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="phanuktasubscriptrightknda" format="2">
+  <advance width="92"/>
+  <anchor x="207.39202765855245" y="-202.8" name="exit"/>
+  <outline>
+    <component base="phanuktasubscriptknda" xOffset="-8" yOffset="-86"/>
+  </outline>
+</glyph>

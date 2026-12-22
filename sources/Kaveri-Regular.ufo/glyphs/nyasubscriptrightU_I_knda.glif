@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nyasubscriptrightUIknda" format="2">
+  <advance width="456"/>
+  <outline>
+    <component base="nyasubscriptUIknda" xOffset="398"/>
+  </outline>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="casubscriptrightknda" format="2">
+  <advance width="221"/>
+  <anchor x="269.79202765855246" y="-202.8" name="exit"/>
+  <outline>
+    <component base="casubscriptknda" xOffset="112" yOffset="-86"/>
+  </outline>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="masubscriptlengthmarkUIknda" format="2">
+  <advance width="679"/>
+  <outline>
+    <component base="masubscriptUIknda" xOffset="8" yOffset="32"/>
+    <component base="ailengthmarkaltUIknda" xOffset="268"/>
+  </outline>
+</glyph>

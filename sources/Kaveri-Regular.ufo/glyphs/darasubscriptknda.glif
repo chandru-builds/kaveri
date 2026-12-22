@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="darasubscriptknda" format="2">
+  <advance width="167"/>
+  <anchor x="222.75202765855246" y="-202.8" name="exit"/>
+  <outline>
+    <component base="rasubscriptaltknda" xOffset="90"/>
+    <component base="dasubscriptknda"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Spacing Combining</string>
+    </dict>
+  </lib>
+</glyph>

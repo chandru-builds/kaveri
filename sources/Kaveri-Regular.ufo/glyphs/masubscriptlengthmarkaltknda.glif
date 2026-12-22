@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="masubscriptlengthmarkaltknda" format="2">
+  <advance width="753"/>
+  <anchor x="-30.687972341447534" y="-202.8" name="entry"/>
+  <outline>
+    <component base="masubscriptknda" xOffset="33" yOffset="-127"/>
+    <component base="ailengthmarkknda" xOffset="608" yOffset="-122"/>
+  </outline>
+</glyph>

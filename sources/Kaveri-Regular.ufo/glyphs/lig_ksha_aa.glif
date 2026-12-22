@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lig_ksha_aa" format="2">
+  <advance width="935"/>
+  <outline>
+    <component base="lig_001_ka_aa"/>
+    <component base="ssasubscriptknda" xOffset="403" yOffset="55"/>
+  </outline>
+</glyph>

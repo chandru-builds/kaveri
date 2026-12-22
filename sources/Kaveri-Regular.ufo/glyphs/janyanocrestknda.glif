@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="janyanocrestknda" format="2">
+  <advance width="735"/>
+  <anchor x="380.6476341733603" y="-24.96" name="Anchor5"/>
+  <anchor x="608.6720276585525" y="-202.8" name="exit"/>
+  <outline>
+    <component base="janocrestknda"/>
+    <component base="nyasubscriptknda" xOffset="562"/>
+  </outline>
+</glyph>

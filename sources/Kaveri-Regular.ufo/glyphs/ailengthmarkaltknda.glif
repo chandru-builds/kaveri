@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ailengthmarkaltknda" format="2">
+  <advance width="445"/>
+  <anchor x="1.3120276585524664" y="-202.8" name="entry"/>
+  <outline>
+    <component base="ailengthmarkknda" xOffset="296" yOffset="-122"/>
+  </outline>
+</glyph>

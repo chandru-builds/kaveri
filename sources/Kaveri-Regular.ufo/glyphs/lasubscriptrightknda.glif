@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lasubscriptrightknda" format="2">
+  <advance width="139"/>
+  <anchor x="194.91202765855246" y="-202.8" name="exit"/>
+  <outline>
+    <component base="lasubscriptknda" xOffset="64" yOffset="-86"/>
+  </outline>
+</glyph>

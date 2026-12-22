@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gasubscriptrightknda" format="2">
+  <advance width="9"/>
+  <anchor x="100.83202765855245" y="-202.8" name="exit"/>
+  <outline>
+    <component base="gasubscriptknda" xOffset="-18" yOffset="-86"/>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="janyivowelUIknda" format="2">
+  <advance width="735"/>
+  <anchor x="381.10858539079413" y="-23.04" name="Anchor5"/>
+  <outline>
+    <component base="jivowelknda"/>
+    <component base="nyasubscriptUIknda" xOffset="562"/>
+  </outline>
+</glyph>

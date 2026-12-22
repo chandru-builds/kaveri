@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kassivowelUIknda" format="2">
+  <advance width="539"/>
+  <anchor x="275.5085853907941" y="-23.04" name="Anchor5"/>
+  <outline>
+    <component base="kivowelknda"/>
+    <component base="ssasubscriptUIknda" xOffset="400" yOffset="51"/>
+  </outline>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mayasubscriptaltknda" format="2">
+  <advance width="726"/>
+  <anchor x="-30.687972341447534" y="-202.8" name="entry"/>
+  <outline>
+    <component base="masubscriptknda" xOffset="33" yOffset="-127"/>
+    <component base="yasubscriptknda" xOffset="515" yOffset="-128"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Spacing Combining</string>
+    </dict>
+  </lib>
+</glyph>

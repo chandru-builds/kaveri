@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rasubscriptlengthmarkaltknda" format="2">
+  <advance width="518"/>
+  <anchor x="-30.687972341447534" y="-202.8" name="entry"/>
+  <outline>
+    <component base="rasubscriptaltknda"/>
+    <component base="ailengthmarkknda" xOffset="374" yOffset="-122"/>
+  </outline>
+</glyph>
