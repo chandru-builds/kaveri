@@ -4,7 +4,6 @@ venv-test
 build.stamp
 out
 proof
-fonts
 node_modules
 package-lock.json
 package.json

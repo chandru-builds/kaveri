@@ -5568,3 +5568,65 @@ feature dist {
 } ChainedContextualGPOS6;
 
 } dist;
+
+
+# Latin soft-dotted decomposition & top mark attachment
+@comb_above = [gravecomb acutecomb uni0302 tildecomb uni0304 uni0306 uni0307 uni0308 uni030A uni030B uni030C];
+@comb_below = [uni0326 uni0327 uni0328];
+markClass gravecomb <anchor -187 577> @TOP_MARKS;
+markClass acutecomb <anchor 4 590> @TOP_MARKS;
+markClass uni0302 <anchor 149 589> @TOP_MARKS;
+markClass tildecomb <anchor -125 592> @TOP_MARKS;
+markClass uni0304 <anchor 159 590> @TOP_MARKS;
+markClass uni0306 <anchor 169 589> @TOP_MARKS;
+markClass uni0307 <anchor 171 617> @TOP_MARKS;
+markClass uni0308 <anchor 170 612> @TOP_MARKS;
+markClass uni030A <anchor 179 586> @TOP_MARKS;
+markClass uni030B <anchor 226 590> @TOP_MARKS;
+markClass uni030C <anchor 184 585> @TOP_MARKS;
+markClass candrabinduknda <anchor -332 -269> @DC_ANCHOR5_MARKS;
+markClass nuktaknda <anchor -274 -25> @DC_ANCHOR5_MARKS;
+markClass uni0951 <anchor -333 -275> @DC_ANCHOR5_MARKS;
+markClass uni0952 <anchor -185 340> @DC_ANCHOR5_MARKS;
+markClass uni1CD0 <anchor -333 -275> @DC_ANCHOR5_MARKS;
+markClass uni1CD2 <anchor -333 -275> @DC_ANCHOR5_MARKS;
+markClass uni1CDA <anchor -333 -275> @DC_ANCHOR5_MARKS;
+markClass uni1CF4 <anchor -332 -269> @DC_ANCHOR5_MARKS;
+feature ccmp {
+  script DFLT;
+  language dflt;
+  lookup ccmp_iogonek_decomp {
+    sub iogonek by dotlessi uni0328;
+  } ccmp_iogonek_decomp;
+  lookup ccmp_soft_dotted {
+    sub i' @comb_above by dotlessi;
+    sub i' @comb_below @comb_above by dotlessi;
+    sub j' @comb_above by uni0237;
+    sub j' @comb_below @comb_above by uni0237;
+    sub iogonek' lookup ccmp_iogonek_decomp @comb_above;
+    sub iogonek' lookup ccmp_iogonek_decomp @comb_below @comb_above;
+  } ccmp_soft_dotted;
+  script latn;
+  language dflt;
+  lookup ccmp_iogonek_decomp;
+  lookup ccmp_soft_dotted;
+} ccmp;
+feature mark {
+  script DFLT;
+  language dflt;
+  lookup mark_dottedcircle_a5 {
+    pos base uni25CC <anchor 303 -25> mark @DC_ANCHOR5_MARKS;
+  } mark_dottedcircle_a5;
+  script latn;
+  language dflt;
+  lookup mark_dottedcircle_a5;
+  lookup mark_latin_top {
+    pos base i <anchor 240 791> mark @TOP_MARKS;
+    pos base j <anchor 141 791> mark @TOP_MARKS;
+    pos base dotlessi <anchor 212 585> mark @TOP_MARKS;
+    pos base uni0237 <anchor 112 585> mark @TOP_MARKS;
+    pos base J <anchor 129 772> mark @TOP_MARKS;
+    pos base iogonek <anchor 184 823> mark @TOP_MARKS;
+    pos base uni25CC <anchor 383 563> mark @TOP_MARKS;
+  } mark_latin_top;
+} mark;

@@ -3,7 +3,7 @@
 <plist version="1.0">
   <dict>
     <key>ascender</key>
-    <integer>909</integer>
+    <integer>1059</integer>
     <key>capHeight</key>
     <integer>690</integer>
     <key>copyright</key>
@@ -44,7 +44,7 @@
     <key>openTypeHeadCreated</key>
     <string>2018/06/13 08:17:29</string>
     <key>openTypeHheaAscender</key>
-    <integer>909</integer>
+    <integer>1059</integer>
     <key>openTypeHheaDescender</key>
     <integer>-581</integer>
     <key>openTypeHheaLineGap</key>
@@ -79,7 +79,7 @@
     <key>openTypeOS2Type</key>
     <array/>
     <key>openTypeOS2TypoAscender</key>
-    <integer>909</integer>
+    <integer>1059</integer>
     <key>openTypeOS2TypoDescender</key>
     <integer>-581</integer>
     <key>openTypeOS2TypoLineGap</key>

@@ -3,6 +3,7 @@
   <advance width="577"/>
   <unicode hex="25CC"/>
   <anchor x="302.8876341733603" y="-24.96" name="Anchor5"/>
+  <anchor x="383" y="563" name="top"/>
   <outline>
     <contour>
       <point x="287.36822509765625" y="-0.5073627233505249" type="curve" smooth="yes"/>
