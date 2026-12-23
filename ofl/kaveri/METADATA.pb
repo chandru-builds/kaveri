@@ -11,7 +11,7 @@ fonts {
   filename: "Kaveri-Regular.ttf"
   post_script_name: "Kaveri-Regular"
   full_name: "Kaveri Regular"
-  copyright: "Copyright 2026 The Kaveri Project Authors (https://github.com/chandru-builds/kaveri)"
+  copyright: "Copyright 2026 The Kaveri Project Authors (https://github.com/chandru-builds/kaveri). All Rights Reserved."
 }
 subsets: "kannada"
 subsets: "latin"
