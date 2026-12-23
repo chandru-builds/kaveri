@@ -38,7 +38,11 @@ test: build.stamp
 	test -f "ofl/$$SLUG/METADATA.pb" && cp "ofl/$$SLUG/METADATA.pb" "$$STAGE/" || true; \
 	test -f "OFL.txt" && cp "OFL.txt" "$$STAGE/" || true; \
 	test -f "documentation/DESCRIPTION.en_us.html" && cp "documentation/DESCRIPTION.en_us.html" "$$STAGE/" || true; \
-	fontspector --profile googlefonts -x unreachable_glyphs -l warn --full-lists --succinct --html out/fontspector/fontspector-report.html --ghmarkdown out/fontspector/fontspector-report.md --badges out/badges $$STAGE/*.ttf || echo '::warning file=sources/config.yaml,title=fontspector failures::The fontspector QA check reported errors in your font. Please check the generated report.'
+	INPUTS="$$(echo $$STAGE/*.ttf)"; \
+	test -f "$$STAGE/METADATA.pb" && INPUTS="$$INPUTS $$STAGE/METADATA.pb" || true; \
+	test -f "$$STAGE/OFL.txt" && INPUTS="$$INPUTS $$STAGE/OFL.txt" || true; \
+	test -f "$$STAGE/DESCRIPTION.en_us.html" && INPUTS="$$INPUTS $$STAGE/DESCRIPTION.en_us.html" || true; \
+	fontspector --profile googlefonts -x unreachable_glyphs -l warn --full-lists --succinct --html out/fontspector/fontspector-report.html --ghmarkdown out/fontspector/fontspector-report.md --badges out/badges $$INPUTS || echo '::warning file=sources/config.yaml,title=fontspector failures::The fontspector QA check reported errors in your font. Please check the generated report.'
 
 proof: venv build.stamp
 	which diff3proof || (echo "diff3proof not found. Please install it with 'cargo binstall diffenator3'." && exit 1)
